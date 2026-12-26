@@ -127,7 +127,7 @@ export default function Hero() {
         >
           Fieldstone Analytics builds the frozen, deterministic single-token encoder behind it —
           sub-milliwatt and bit-exact. Validated across more than a dozen sensing modalities, backed
-          by a substantial patent-pending portfolio, and documented in 97 open-access studies.
+          by a substantial patent-pending portfolio, and documented in 98 open-access studies.
         </motion.p>
 
         {/* CTA buttons */}
